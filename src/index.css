@@ -1,0 +1,92 @@
+.TituloGasolina {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  font-family: Arial, sans-serif;
+}
+
+.TituloGasolina img {
+  width: 140px;
+  margin-bottom: 25px;
+}
+
+.CamposPosto {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 280px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.CamposPosto input {
+  padding: 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.CamposPosto input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+.CamposPosto button {
+  padding: 12px;
+  font-size: 16px;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.CamposPosto button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.3);
+}
+
+.CamposPosto h2 {
+  text-align: center;
+  margin-top: 10px;
+  color: #333;
+  font-size: 18px;
+}
+
+.BotaoCalcular {
+  padding: 12px;
+  font-size: 16px;
+  background: linear-gradient(90deg, #28a745, #218838);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.BotaoCalcular:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(40, 167, 69, 0.3);
+}
+.ResultadoBox {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 280px;
+}
+
+
+.ResultadoBox h2 {
+  text-align: center;
+  color: #333;
+  font-size: 18px;
+}
